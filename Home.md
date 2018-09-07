@@ -2,6 +2,6 @@
 
 This is intended as a guide for the most common uses of Javascript.
 
-DOM manipulation
-Common Regex
-Word counter
+- [DOM manipulation](https://github.com/Alejandro-SA/LearningJS/wiki/DOM-Manipulation)
+- Common Regex
+- Word counter
