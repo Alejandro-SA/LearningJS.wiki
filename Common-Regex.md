@@ -8,7 +8,7 @@ A good place to test Regex expressions is [Ragexpal](https://www.regexpal.com/)
 
 ### Name
 
-` /^[A-Za-z]*$/ `
+` /^[^\s][A-Za-z\s]*$/ `
 
 ### E-mail
 
